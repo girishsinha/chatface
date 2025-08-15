@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--foreground);
+  font-family: "Roboto", sans-serif;
+  /* color: #ffffff; */
+}
+.backgroundImage {
+  background-image: url("../public/backpng.png");
+  /* background-repeat: no-repeat; */
+  background-position: right top;
+  /* opacity: 0.5; */
+  /* background-blend-mode: overlay; */
+}
+
+::-webkit-scrollbar:horizontal {
+  display: none;
+}
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  border-radius: 5px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  border: 0;
+}
