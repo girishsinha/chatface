@@ -1,0 +1,23 @@
+{
+  "name": "chatface-backend",
+  "version": "1.0.0",
+  "description": "chat app that enable to talk to a Ai verson of people or is an app where we can talk with personas",
+  "license": "ISC",
+  "author": "girish sinha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "openai": "^5.12.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
